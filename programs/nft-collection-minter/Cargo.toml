@@ -1,0 +1,21 @@
+[package]
+name = "nft-collection-minter"
+version = "0.1.0"
+description = "NFT Collection and Minting using Metaplex Token Metadata"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "nft_collection_minter"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+
+[dependencies]
+anchor-lang = "0.31.1"
+anchor-spl = "0.31.1"
+mpl-token-metadata = "3.2.0"
